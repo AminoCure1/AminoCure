@@ -25,7 +25,7 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   // ========================================
-  // 1. الوضع الداكن والفاتح
+  // 1. الوضع الداكن والفاتح (الافتراضي: داكن)
   // ========================================
 
   let savedTheme = null;
@@ -36,14 +36,9 @@ document.addEventListener("DOMContentLoaded", function () {
     savedTheme = null;
   }
 
-  if (savedTheme === "dark") {
-    body.classList.add("dark");
-  } else if (savedTheme === "light") {
+  if (savedTheme === "light") {
     body.classList.remove("dark");
-  } else if (
-    window.matchMedia &&
-    window.matchMedia("(prefers-color-scheme: dark)").matches
-  ) {
+  } else {
     body.classList.add("dark");
   }
 
@@ -396,14 +391,14 @@ document.addEventListener("DOMContentLoaded", function () {
       "An online store for Amino Cure Pharmacy to display products and make ordering simple and fast."
     ],
     [".projects-page-card:nth-child(5) .projects-page-button span", "Visit the Store"],
-     // المشروع 6
+
+    // المشروع 6
     [".projects-page-card:nth-child(6) .projects-page-category", "Pharmacy App", "text"],
     [
       ".projects-page-card:nth-child(6) .projects-page-content > p",
       "An Arabic pharmacy simulation app that works offline. Serve patients speaking a Sudanese dialect, ask them questions, dispense the right medicine, bill them, and learn safe dispensing step by step."
     ],
     [".projects-page-card:nth-child(6) .projects-page-button span", "Try the App"],
-
 
     // حالة المشاريع + العودة
     [".projects-page-status", "Under development — not yet complete", "text"],
@@ -487,6 +482,7 @@ document.addEventListener("DOMContentLoaded", function () {
         ? "صورة صاحب Amino Cure"
         : "Amino Cure founder profile photo";
     }
+
     // ترجمة التلميحات والنصوص الخفية
     const hiddenTexts = [
       ["#backToTop", "Back to top"],
@@ -528,6 +524,7 @@ document.addEventListener("DOMContentLoaded", function () {
       followProfile.alt =
         language === "ar" ? followProfile.dataset.arAlt : "Amin - Amino Cure";
     }
+
     // زر اللغة
     if (languageToggle) {
       languageToggle.textContent = language === "ar" ? "EN" : "عربي";
