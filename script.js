@@ -396,6 +396,14 @@ document.addEventListener("DOMContentLoaded", function () {
       "An online store for Amino Cure Pharmacy to display products and make ordering simple and fast."
     ],
     [".projects-page-card:nth-child(5) .projects-page-button span", "Visit the Store"],
+     // المشروع 6
+    [".projects-page-card:nth-child(6) .projects-page-category", "Pharmacy App", "text"],
+    [
+      ".projects-page-card:nth-child(6) .projects-page-content > p",
+      "An Arabic pharmacy simulation app that works offline. Serve patients speaking a Sudanese dialect, ask them questions, dispense the right medicine, bill them, and learn safe dispensing step by step."
+    ],
+    [".projects-page-card:nth-child(6) .projects-page-button span", "Try the App"],
+
 
     // حالة المشاريع + العودة
     [".projects-page-status", "Under development — not yet complete", "text"],
